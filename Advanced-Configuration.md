@@ -5,10 +5,10 @@
 
 ## Custom Tracking
 
-### What
+#### What
 Custom tracking allows you to monitor specific events or interactions in your Streamlit app beyond the default page views and widget interactions.
 
-### How
+## How
 To implement custom tracking, you can use the `start_tracking()` and `stop_tracking()` methods around your custom event code:
 ```python
 import streamlit as st
