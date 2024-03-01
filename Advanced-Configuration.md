@@ -1,6 +1,3 @@
-
-# Advanced Configuration for streamlit-analytics2
-
 `streamlit-analytics2` offers several advanced configuration options to give you more control over tracking and to enhance the functionality of your analytics. Here's how to utilize these features effectively:
 
 ## Custom Tracking
