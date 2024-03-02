@@ -1,4 +1,4 @@
-1. [Getting Started]()
+1. [Getting Started]
 
     Introduction: Brief overview of streamlit-analytics2, its purpose, and key features.
     Installation: Step-by-step instructions on how to install streamlit-analytics2 using pip.
