@@ -1,34 +1,30 @@
-Welcome!
-Kindly find an overview below and you can navigate to the relevant section on the table of context bar on the right -->
-Please open an [issue](https://github.com/444B/streamlit-analytics2/issues) should you want to contribute wiki documentation or update anything not accurate.
-Thanks!
+<!-- Generated from docs/README.md in the main repository by scripts/sync_wiki.py. Edit there, not here. -->
 
-0. Migration Guide
-   A step by step guide on how to migrate from the upstream project to streamlit-analytics2, which addresses security issues and other improvements.
-   
+# streamlit-analytics2 documentation
 
+Privacy-first usage analytics for Streamlit apps. These pages are the
+reference for humans and for AI assistants alike: every page states what a
+feature does, the exact code to use it, and what data it produces.
 
-1. [Getting Started]
+| Page | Read it when you want to |
+|---|---|
+| [Getting started](Getting-started) | add analytics to an app in two minutes |
+| [API reference](Api) | know every argument of `track()`, `start_tracking()`, `stop_tracking()`, `event()` |
+| [Dashboard](Dashboard) | understand each number and chart at `?analytics=on` |
+| [Storage](Storage) | keep data across restarts: JSON, JSONL, SQLite, your own backend |
+| [Events and data model](Events) | read the event log with pandas, SQLite or DuckDB |
+| [Custom events](Custom-events) | count things your app does, not just widgets |
+| [Raw data query](Query) | run SQL on the dashboard, with examples and the security model |
+| [Privacy](Privacy) | what is stored, what never is, GDPR notes |
+| [Multipage apps](Multipage) | per-page numbers with `pages/` or `st.navigation` |
+| [Deployment](Deployment) | Streamlit Community Cloud, Docker, Cloud Run, secrets |
+| [Firestore](Firestore) | persist the counters in Firestore, step by step |
+| [FAQ](Faq) | the dashboard does not show, numbers look wrong, install problems |
+| [Upgrading](Upgrading) | moving from 0.10 or from the original streamlit-analytics |
+| [For AI agents](For-ai-agents) | canonical snippets and decisions when integrating on someone's behalf |
 
-    Introduction: Brief overview of streamlit-analytics2, its purpose, and key features.  
-    Installation: Step-by-step instructions on how to install streamlit-analytics2 using pip.  
-    Quick Start Guide: A simple example to get users up and running with basic functionality.  
+Machine-readable summaries: [`llms.txt`](https://github.com/444B/streamlit-analytics2/blob/main/llms.txt) (short) and
+[`llms-full.txt`](https://raw.githubusercontent.com/444B/streamlit-analytics2/main/llms-full.txt) (all of these pages in one file).
 
-2. [Advanced Configuration]
-
-    Custom Tracking: How to implement custom tracking beyond the default setup, including tracking specific widgets and actions.  
-    Password Protection: Detailed setup for adding password protection to analytics results.  
-    Firestore Integration: Instructions for setting up Firestore for persistent storage of analytics data.  
-    JSON Storage: Guide on how to save and load analytics data using JSON files.  
-
-3. [FAQs] - Coming soon
-
-    Address common questions and troubleshooting tips regarding installation, usage, and configuration.  
-
-4. [Contributing](https://github.com/444B/streamlit-analytics2/blob/main/.github/CONTRIBUTING.md) 
-
-    Guidelines on how to contribute to streamlit-analytics2, including how to submit pull requests, report bugs, and suggest features.  
-
-5. [Security](https://github.com/444B/streamlit-analytics2/blob/main/.github/SECURITY.md)
-
-    Explanation of the project's security practices, how to report security vulnerabilities, and the policy for addressing them.  
+Source: https://github.com/444B/streamlit-analytics2. Package:
+`pip install streamlit-analytics2` or `uv add streamlit-analytics2`.
